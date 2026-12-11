@@ -1,0 +1,46 @@
+# Конфигурация doxygen для лабораторной работы №4
+
+PROJECT_NAME           = "Шифры Гронсфельда и маршрутной перестановки"
+PROJECT_NUMBER         = "1.0"
+OUTPUT_LANGUAGE        = Russian
+OUTPUT_DIRECTORY       = ./doc
+
+INPUT                  = ./alpha/modAlphaCipher.h \
+                         ./alpha/modAlphaCipher.cpp \
+                         ./alpha/main.cpp \
+                         ./beta/modeBetaCipher.h \
+                         ./beta/modeBetaCipher.cpp \
+                         ./beta/main.cpp
+
+INPUT_ENCODING         = UTF-8
+FILE_PATTERNS          = *.h *.cpp
+
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+
+GENERATE_LATEX         = YES
+LATEX_OUTPUT           = latex
+USE_PDFLATEX           = YES
+COMPACT_LATEX          = YES
+PDF_HYPERLINKS         = YES
+
+GENERATE_RTF           = NO
+GENERATE_MAN           = NO
+GENERATE_XML           = NO
+
+RECURSIVE              = NO
+QUIET                  = NO
+WARNINGS               = YES
+
+HAVE_DOT               = YES
+DOT_PATH               =
+CLASS_DIAGRAMS         = YES
+CLASS_GRAPH            = YES
+COLLABORATION_GRAPH    = YES
+INCLUDE_GRAPH          = YES
+INCLUDED_BY_GRAPH      = YES
+CALL_GRAPH             = YES
