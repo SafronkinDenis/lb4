@@ -1,0 +1,606 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Шифры Гронсфельда и маршрутной перестановки: Класс modAlphaCipher</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Шифры Гронсфельда и маршрутной перестановки<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="#pri-static-attribs">Закрытые статические данные</a> &#124;
+<a href="classmodAlphaCipher-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс modAlphaCipher</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Шифрование русскоязычных сообщений методом Гронсфельда  
+ <a href="classmodAlphaCipher.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="modAlphaCipher_8h_source.html">modAlphaCipher.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a4f0a86c20f5d836f66cb1e640d875e6b" id="r_a4f0a86c20f5d836f66cb1e640d875e6b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#a4f0a86c20f5d836f66cb1e640d875e6b">modAlphaCipher</a> ()=delete</td></tr>
+<tr class="memdesc:a4f0a86c20f5d836f66cb1e640d875e6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрет конструктора без ключа  <br /></td></tr>
+<tr class="separator:a4f0a86c20f5d836f66cb1e640d875e6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a314fca132f4e74faca280b7c1fad7cb5" id="r_a314fca132f4e74faca280b7c1fad7cb5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#a314fca132f4e74faca280b7c1fad7cb5">modAlphaCipher</a> (const std::wstring &amp;skey)</td></tr>
+<tr class="memdesc:a314fca132f4e74faca280b7c1fad7cb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор для установки ключа  <br /></td></tr>
+<tr class="separator:a314fca132f4e74faca280b7c1fad7cb5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5edc499881373a275a3cd14f0cab6c19" id="r_a5edc499881373a275a3cd14f0cab6c19"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#a5edc499881373a275a3cd14f0cab6c19">encrypt</a> (const std::wstring &amp;open_text)</td></tr>
+<tr class="memdesc:a5edc499881373a275a3cd14f0cab6c19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Зашифрование открытого текста  <br /></td></tr>
+<tr class="separator:a5edc499881373a275a3cd14f0cab6c19"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a941eab79d9ec1a8de4e1f9cf2a80ff35" id="r_a941eab79d9ec1a8de4e1f9cf2a80ff35"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#a941eab79d9ec1a8de4e1f9cf2a80ff35">decrypt</a> (const std::wstring &amp;cipher_text)</td></tr>
+<tr class="memdesc:a941eab79d9ec1a8de4e1f9cf2a80ff35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Расшифрование зашифрованного текста  <br /></td></tr>
+<tr class="separator:a941eab79d9ec1a8de4e1f9cf2a80ff35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:a4d774b0cb0f577519e53756cfe349ddf" id="r_a4d774b0cb0f577519e53756cfe349ddf"><td class="memItemLeft" align="right" valign="top">std::vector&lt; unsigned &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#a4d774b0cb0f577519e53756cfe349ddf">convert</a> (const std::wstring &amp;s)</td></tr>
+<tr class="memdesc:a4d774b0cb0f577519e53756cfe349ddf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Преобразование строки в числовой вектор  <br /></td></tr>
+<tr class="separator:a4d774b0cb0f577519e53756cfe349ddf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f59ea492eacddbe06894f887e6d95b0" id="r_a6f59ea492eacddbe06894f887e6d95b0"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#a6f59ea492eacddbe06894f887e6d95b0">convert</a> (const std::vector&lt; unsigned &gt; &amp;v)</td></tr>
+<tr class="memdesc:a6f59ea492eacddbe06894f887e6d95b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Преобразование числового вектора в строку  <br /></td></tr>
+<tr class="separator:a6f59ea492eacddbe06894f887e6d95b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36544c603bcd87edcc33df0c8fa26c9f" id="r_a36544c603bcd87edcc33df0c8fa26c9f"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#a36544c603bcd87edcc33df0c8fa26c9f">getValidKey</a> (const std::wstring &amp;s)</td></tr>
+<tr class="memdesc:a36544c603bcd87edcc33df0c8fa26c9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Валидация и нормализация ключа  <br /></td></tr>
+<tr class="separator:a36544c603bcd87edcc33df0c8fa26c9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e2be98736fee4107c92f5a8fcba4d1d" id="r_a8e2be98736fee4107c92f5a8fcba4d1d"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#a8e2be98736fee4107c92f5a8fcba4d1d">getValidOpenText</a> (const std::wstring &amp;s)</td></tr>
+<tr class="memdesc:a8e2be98736fee4107c92f5a8fcba4d1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Валидация и нормализация открытого текста  <br /></td></tr>
+<tr class="separator:a8e2be98736fee4107c92f5a8fcba4d1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67de093db93e0dab43381326d4da1835" id="r_a67de093db93e0dab43381326d4da1835"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#a67de093db93e0dab43381326d4da1835">getValidCipherText</a> (const std::wstring &amp;s)</td></tr>
+<tr class="memdesc:a67de093db93e0dab43381326d4da1835"><td class="mdescLeft">&#160;</td><td class="mdescRight">Валидация зашифрованного текста  <br /></td></tr>
+<tr class="separator:a67de093db93e0dab43381326d4da1835"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ab7e0c7d3c87f4c8b7435d84f31c6cb62" id="r_ab7e0c7d3c87f4c8b7435d84f31c6cb62"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#ab7e0c7d3c87f4c8b7435d84f31c6cb62">numAlpha</a> = L&quot;АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ&quot;</td></tr>
+<tr class="memdesc:ab7e0c7d3c87f4c8b7435d84f31c6cb62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Алфавит по порядку (33 буквы)  <br /></td></tr>
+<tr class="separator:ab7e0c7d3c87f4c8b7435d84f31c6cb62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad077ab9ddf6dc8ed81ee4e29bee1565b" id="r_ad077ab9ddf6dc8ed81ee4e29bee1565b"><td class="memItemLeft" align="right" valign="top">std::map&lt; wchar_t, unsigned &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#ad077ab9ddf6dc8ed81ee4e29bee1565b">alphaNum</a></td></tr>
+<tr class="memdesc:ad077ab9ddf6dc8ed81ee4e29bee1565b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ассоциативный массив «номер по символу»  <br /></td></tr>
+<tr class="separator:ad077ab9ddf6dc8ed81ee4e29bee1565b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a881f38bc68a058070c680128827b37fc" id="r_a881f38bc68a058070c680128827b37fc"><td class="memItemLeft" align="right" valign="top">std::vector&lt; unsigned &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#a881f38bc68a058070c680128827b37fc">key</a></td></tr>
+<tr class="memdesc:a881f38bc68a058070c680128827b37fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ключ в числовом виде  <br /></td></tr>
+<tr class="separator:a881f38bc68a058070c680128827b37fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Закрытые статические данные</h2></td></tr>
+<tr class="memitem:a580bca4f026c2184a31aef51bf9b81d9" id="r_a580bca4f026c2184a31aef51bf9b81d9"><td class="memItemLeft" align="right" valign="top">static constexpr unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodAlphaCipher.html#a580bca4f026c2184a31aef51bf9b81d9">MAX_KEY_LEN</a> = 100</td></tr>
+<tr class="memdesc:a580bca4f026c2184a31aef51bf9b81d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Максимальная длина ключа  <br /></td></tr>
+<tr class="separator:a580bca4f026c2184a31aef51bf9b81d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Шифрование русскоязычных сообщений методом Гронсфельда </p>
+<p>Ключ устанавливается в конструкторе. Методы <a class="el" href="classmodAlphaCipher.html#a5edc499881373a275a3cd14f0cab6c19" title="Зашифрование открытого текста">encrypt()</a> и <a class="el" href="classmodAlphaCipher.html#a941eab79d9ec1a8de4e1f9cf2a80ff35" title="Расшифрование зашифрованного текста">decrypt()</a> многократно работают с одним и тем же ключом. Алфавит — 33 русские буквы включая Ё. Каждая буква имеет номер от 0 до 32. Зашифрование: сложение номера символа текста с номером символа ключа по модулю 33. Расшифрование: вычитание ключа по модулю 33. </p><dl class="section warning"><dt>Предупреждения</dt><dd>Реализация только для русского языка </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8h_source.html">modAlphaCipher.h</a> строка <a class="el" href="modAlphaCipher_8h_source.html#l00049">49</a></p>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="a4f0a86c20f5d836f66cb1e640d875e6b" name="a4f0a86c20f5d836f66cb1e640d875e6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f0a86c20f5d836f66cb1e640d875e6b">&#9670;&#160;</a></span>modAlphaCipher() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">modAlphaCipher::modAlphaCipher </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Запрет конструктора без ключа </p>
+
+</div>
+</div>
+<a id="a314fca132f4e74faca280b7c1fad7cb5" name="a314fca132f4e74faca280b7c1fad7cb5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a314fca132f4e74faca280b7c1fad7cb5">&#9670;&#160;</a></span>modAlphaCipher() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">modAlphaCipher::modAlphaCipher </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>skey</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Конструктор для установки ключа </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">skey</td><td>Строка ключа из русских букв </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если ключ некорректен </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8cpp_source.html">modAlphaCipher.cpp</a> строка <a class="el" href="modAlphaCipher_8cpp_source.html#l00028">28</a></p>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="a6f59ea492eacddbe06894f887e6d95b0" name="a6f59ea492eacddbe06894f887e6d95b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f59ea492eacddbe06894f887e6d95b0">&#9670;&#160;</a></span>convert() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modAlphaCipher::convert </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; unsigned &gt; &amp;&#160;</td>
+          <td class="paramname"><em>v</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Преобразование числового вектора в строку </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">v</td><td>Вектор номеров символов </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Строка из прописных русских букв </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8cpp_source.html">modAlphaCipher.cpp</a> строка <a class="el" href="modAlphaCipher_8cpp_source.html#l00110">110</a></p>
+
+</div>
+</div>
+<a id="a4d774b0cb0f577519e53756cfe349ddf" name="a4d774b0cb0f577519e53756cfe349ddf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d774b0cb0f577519e53756cfe349ddf">&#9670;&#160;</a></span>convert() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; unsigned &gt; modAlphaCipher::convert </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Преобразование строки в числовой вектор </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>Строка из прописных русских букв </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Вектор номеров символов в алфавите </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8cpp_source.html">modAlphaCipher.cpp</a> строка <a class="el" href="modAlphaCipher_8cpp_source.html#l00102">102</a></p>
+
+</div>
+</div>
+<a id="a941eab79d9ec1a8de4e1f9cf2a80ff35" name="a941eab79d9ec1a8de4e1f9cf2a80ff35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a941eab79d9ec1a8de4e1f9cf2a80ff35">&#9670;&#160;</a></span>decrypt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modAlphaCipher::decrypt </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>cipher_text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Расшифрование зашифрованного текста </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">cipher_text</td><td>Зашифрованный текст. Должен содержать только прописные русские буквы. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Расшифрованная строка из прописных русских букв </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если текст пустой или содержит недопустимые символы </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8cpp_source.html">modAlphaCipher.cpp</a> строка <a class="el" href="modAlphaCipher_8cpp_source.html#l00094">94</a></p>
+
+</div>
+</div>
+<a id="a5edc499881373a275a3cd14f0cab6c19" name="a5edc499881373a275a3cd14f0cab6c19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5edc499881373a275a3cd14f0cab6c19">&#9670;&#160;</a></span>encrypt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modAlphaCipher::encrypt </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>open_text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Зашифрование открытого текста </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">open_text</td><td>Открытый текст. Строчные символы автоматически преобразуются к прописным. Все не-буквы удаляются. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Зашифрованная строка из прописных русских букв </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если текст пустой или не содержит русских букв </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8cpp_source.html">modAlphaCipher.cpp</a> строка <a class="el" href="modAlphaCipher_8cpp_source.html#l00086">86</a></p>
+
+</div>
+</div>
+<a id="a67de093db93e0dab43381326d4da1835" name="a67de093db93e0dab43381326d4da1835"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67de093db93e0dab43381326d4da1835">&#9670;&#160;</a></span>getValidCipherText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modAlphaCipher::getValidCipherText </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Валидация зашифрованного текста </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>Исходный зашифрованный текст </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Тот же текст без изменений </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если текст пустой </td></tr>
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если есть символы, отличные от прописных русских букв </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8cpp_source.html">modAlphaCipher.cpp</a> строка <a class="el" href="modAlphaCipher_8cpp_source.html#l00074">74</a></p>
+
+</div>
+</div>
+<a id="a36544c603bcd87edcc33df0c8fa26c9f" name="a36544c603bcd87edcc33df0c8fa26c9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36544c603bcd87edcc33df0c8fa26c9f">&#9670;&#160;</a></span>getValidKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modAlphaCipher::getValidKey </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Валидация и нормализация ключа </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>Исходная строка ключа </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ключ из прописных русских букв </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если ключ пустой </td></tr>
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если ключ длиннее 100 символов </td></tr>
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если в ключе есть недопустимые символы </td></tr>
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если ключ вырожденный (более половины символов А) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8cpp_source.html">modAlphaCipher.cpp</a> строка <a class="el" href="modAlphaCipher_8cpp_source.html#l00035">35</a></p>
+
+</div>
+</div>
+<a id="a8e2be98736fee4107c92f5a8fcba4d1d" name="a8e2be98736fee4107c92f5a8fcba4d1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e2be98736fee4107c92f5a8fcba4d1d">&#9670;&#160;</a></span>getValidOpenText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modAlphaCipher::getValidOpenText </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Валидация и нормализация открытого текста </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>Исходный открытый текст </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Текст из прописных русских букв без не-букв </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если после удаления не-букв текст пустой </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8cpp_source.html">modAlphaCipher.cpp</a> строка <a class="el" href="modAlphaCipher_8cpp_source.html#l00062">62</a></p>
+
+</div>
+</div>
+<h2 class="groupheader">Данные класса</h2>
+<a id="ad077ab9ddf6dc8ed81ee4e29bee1565b" name="ad077ab9ddf6dc8ed81ee4e29bee1565b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad077ab9ddf6dc8ed81ee4e29bee1565b">&#9670;&#160;</a></span>alphaNum</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;wchar_t, unsigned&gt; modAlphaCipher::alphaNum</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ассоциативный массив «номер по символу» </p>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8h_source.html">modAlphaCipher.h</a> строка <a class="el" href="modAlphaCipher_8h_source.html#l00052">52</a></p>
+
+</div>
+</div>
+<a id="a881f38bc68a058070c680128827b37fc" name="a881f38bc68a058070c680128827b37fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a881f38bc68a058070c680128827b37fc">&#9670;&#160;</a></span>key</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;unsigned&gt; modAlphaCipher::key</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ключ в числовом виде </p>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8h_source.html">modAlphaCipher.h</a> строка <a class="el" href="modAlphaCipher_8h_source.html#l00053">53</a></p>
+
+</div>
+</div>
+<a id="a580bca4f026c2184a31aef51bf9b81d9" name="a580bca4f026c2184a31aef51bf9b81d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a580bca4f026c2184a31aef51bf9b81d9">&#9670;&#160;</a></span>MAX_KEY_LEN</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr unsigned modAlphaCipher::MAX_KEY_LEN = 100</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Максимальная длина ключа </p>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8h_source.html">modAlphaCipher.h</a> строка <a class="el" href="modAlphaCipher_8h_source.html#l00054">54</a></p>
+
+</div>
+</div>
+<a id="ab7e0c7d3c87f4c8b7435d84f31c6cb62" name="ab7e0c7d3c87f4c8b7435d84f31c6cb62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7e0c7d3c87f4c8b7435d84f31c6cb62">&#9670;&#160;</a></span>numAlpha</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modAlphaCipher::numAlpha = L&quot;АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Алфавит по порядку (33 буквы) </p>
+
+<p class="definition">См. определение в файле <a class="el" href="modAlphaCipher_8h_source.html">modAlphaCipher.h</a> строка <a class="el" href="modAlphaCipher_8h_source.html#l00051">51</a></p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>A/<a class="el" href="modAlphaCipher_8h_source.html">modAlphaCipher.h</a></li>
+<li>A/<a class="el" href="modAlphaCipher_8cpp_source.html">modAlphaCipher.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

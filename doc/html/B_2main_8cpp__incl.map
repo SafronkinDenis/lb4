@@ -1,0 +1,17 @@
+<map id="B/main.cpp" name="B/main.cpp">
+<area shape="rect" id="Node000001" title="Главный модуль программы шифрования табличной маршрутной перестановки" alt="" coords="210,5,305,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,85,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,33,93,77,92,72,222,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="109,79,171,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="240,33,172,74,170,69,237,28"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="195,79,253,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="254,32,238,67,233,65,249,30"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="319,152,377,177"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="267,30,336,139,331,142,262,33"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="407,152,494,177"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="305,22,409,42,455,57,473,66,485,77,491,93,489,111,473,142,468,140,484,109,486,94,480,80,470,71,453,62,407,47,304,28"/>
+<area shape="rect" id="Node000007" href="$modeBetaCipher_8h.html" title="Заголовочный файл модуля шифрования табличной маршрутной перестановки" alt="" coords="329,79,471,104"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="281,28,366,70,363,75,279,33"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="394,106,367,142,362,139,389,103"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="411,103,437,139,432,142,406,106"/>
+</map>

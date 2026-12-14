@@ -1,0 +1,493 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Шифры Гронсфельда и маршрутной перестановки: Класс modeBetaCipher</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Шифры Гронсфельда и маршрутной перестановки<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="#pri-static-attribs">Закрытые статические данные</a> &#124;
+<a href="classmodeBetaCipher-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс modeBetaCipher</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Шифр табличной маршрутной перестановки  
+ <a href="classmodeBetaCipher.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="modeBetaCipher_8h_source.html">modeBetaCipher.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a9ddaf1a7b42e69210d148f79bb91ddd0" id="r_a9ddaf1a7b42e69210d148f79bb91ddd0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodeBetaCipher.html#a9ddaf1a7b42e69210d148f79bb91ddd0">modeBetaCipher</a> ()=delete</td></tr>
+<tr class="memdesc:a9ddaf1a7b42e69210d148f79bb91ddd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрет конструктора без ключа  <br /></td></tr>
+<tr class="separator:a9ddaf1a7b42e69210d148f79bb91ddd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2013ca61c8d3dfb289939fcb84ec526a" id="r_a2013ca61c8d3dfb289939fcb84ec526a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodeBetaCipher.html#a2013ca61c8d3dfb289939fcb84ec526a">modeBetaCipher</a> (unsigned key)</td></tr>
+<tr class="memdesc:a2013ca61c8d3dfb289939fcb84ec526a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор для установки ключа  <br /></td></tr>
+<tr class="separator:a2013ca61c8d3dfb289939fcb84ec526a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49874c9c9d208587fbcd50bf405444ac" id="r_a49874c9c9d208587fbcd50bf405444ac"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodeBetaCipher.html#a49874c9c9d208587fbcd50bf405444ac">encrypt</a> (const std::wstring &amp;text)</td></tr>
+<tr class="memdesc:a49874c9c9d208587fbcd50bf405444ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Зашифрование открытого текста  <br /></td></tr>
+<tr class="separator:a49874c9c9d208587fbcd50bf405444ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9eb2458a00d80abcf96900d4ca10f19b" id="r_a9eb2458a00d80abcf96900d4ca10f19b"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodeBetaCipher.html#a9eb2458a00d80abcf96900d4ca10f19b">decrypt</a> (const std::wstring &amp;text)</td></tr>
+<tr class="memdesc:a9eb2458a00d80abcf96900d4ca10f19b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Расшифрование зашифрованного текста  <br /></td></tr>
+<tr class="separator:a9eb2458a00d80abcf96900d4ca10f19b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:afed8bcc8d803126d9786e83f2853d60d" id="r_afed8bcc8d803126d9786e83f2853d60d"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodeBetaCipher.html#afed8bcc8d803126d9786e83f2853d60d">getValidOpenText</a> (const std::wstring &amp;s)</td></tr>
+<tr class="memdesc:afed8bcc8d803126d9786e83f2853d60d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Валидация и нормализация открытого текста  <br /></td></tr>
+<tr class="separator:afed8bcc8d803126d9786e83f2853d60d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a397a667df3d80617b1eb2a50e555fc28" id="r_a397a667df3d80617b1eb2a50e555fc28"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodeBetaCipher.html#a397a667df3d80617b1eb2a50e555fc28">getValidCipherText</a> (const std::wstring &amp;s)</td></tr>
+<tr class="memdesc:a397a667df3d80617b1eb2a50e555fc28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Валидация зашифрованного текста  <br /></td></tr>
+<tr class="separator:a397a667df3d80617b1eb2a50e555fc28"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a875ec7555cc43af953d70a2bf46b8d3d" id="r_a875ec7555cc43af953d70a2bf46b8d3d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodeBetaCipher.html#a875ec7555cc43af953d70a2bf46b8d3d">checkUsefulPermutation</a> (unsigned n) const</td></tr>
+<tr class="memdesc:a875ec7555cc43af953d70a2bf46b8d3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверка невырожденности перестановки  <br /></td></tr>
+<tr class="separator:a875ec7555cc43af953d70a2bf46b8d3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a15bc3f884cf6fdb14732f8f4ff0009a4" id="r_a15bc3f884cf6fdb14732f8f4ff0009a4"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a></td></tr>
+<tr class="memdesc:a15bc3f884cf6fdb14732f8f4ff0009a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество столбцов таблицы (ключ)  <br /></td></tr>
+<tr class="separator:a15bc3f884cf6fdb14732f8f4ff0009a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Закрытые статические данные</h2></td></tr>
+<tr class="memitem:a412889841779526010ecb55486da638a" id="r_a412889841779526010ecb55486da638a"><td class="memItemLeft" align="right" valign="top">static constexpr unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodeBetaCipher.html#a412889841779526010ecb55486da638a">MIN_KEY</a> = 2</td></tr>
+<tr class="memdesc:a412889841779526010ecb55486da638a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Минимально допустимый ключ  <br /></td></tr>
+<tr class="separator:a412889841779526010ecb55486da638a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad36c657d0dab56afef91cc8acf6dccd0" id="r_ad36c657d0dab56afef91cc8acf6dccd0"><td class="memItemLeft" align="right" valign="top">static constexpr unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodeBetaCipher.html#ad36c657d0dab56afef91cc8acf6dccd0">MAX_KEY</a> = 100</td></tr>
+<tr class="memdesc:ad36c657d0dab56afef91cc8acf6dccd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Максимально допустимый ключ  <br /></td></tr>
+<tr class="separator:ad36c657d0dab56afef91cc8acf6dccd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Шифр табличной маршрутной перестановки </p>
+<p>Ключ — количество столбцов таблицы (от 2 до 100). Маршрут записи: по горизонтали слева направо, сверху вниз. Маршрут считывания: сверху вниз, справа налево. Открытый текст нормализуется: строчные буквы переводятся в прописные, все не-буквы удаляются. </p><dl class="section warning"><dt>Предупреждения</dt><dd>Реализация только для русского языка </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modeBetaCipher_8h_source.html">modeBetaCipher.h</a> строка <a class="el" href="modeBetaCipher_8h_source.html#l00048">48</a></p>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="a9ddaf1a7b42e69210d148f79bb91ddd0" name="a9ddaf1a7b42e69210d148f79bb91ddd0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ddaf1a7b42e69210d148f79bb91ddd0">&#9670;&#160;</a></span>modeBetaCipher() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">modeBetaCipher::modeBetaCipher </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Запрет конструктора без ключа </p>
+
+</div>
+</div>
+<a id="a2013ca61c8d3dfb289939fcb84ec526a" name="a2013ca61c8d3dfb289939fcb84ec526a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2013ca61c8d3dfb289939fcb84ec526a">&#9670;&#160;</a></span>modeBetaCipher() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">modeBetaCipher::modeBetaCipher </td>
+          <td>(</td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Конструктор для установки ключа </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">key</td><td>Количество столбцов таблицы (от 2 до 100) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если ключ меньше 2 или больше 100 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modeBetaCipher_8cpp_source.html">modeBetaCipher.cpp</a> строка <a class="el" href="modeBetaCipher_8cpp_source.html#l00037">37</a></p>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="a875ec7555cc43af953d70a2bf46b8d3d" name="a875ec7555cc43af953d70a2bf46b8d3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a875ec7555cc43af953d70a2bf46b8d3d">&#9670;&#160;</a></span>checkUsefulPermutation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void modeBetaCipher::checkUsefulPermutation </td>
+          <td>(</td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>n</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверка невырожденности перестановки </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">n</td><td>Длина текста </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если текст короче ключа (перестановка вырождается в переворот строки) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modeBetaCipher_8cpp_source.html">modeBetaCipher.cpp</a> строка <a class="el" href="modeBetaCipher_8cpp_source.html#l00071">71</a></p>
+
+</div>
+</div>
+<a id="a9eb2458a00d80abcf96900d4ca10f19b" name="a9eb2458a00d80abcf96900d4ca10f19b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9eb2458a00d80abcf96900d4ca10f19b">&#9670;&#160;</a></span>decrypt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modeBetaCipher::decrypt </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Расшифрование зашифрованного текста </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>Зашифрованный текст. Должен содержать только прописные русские буквы. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Расшифрованная строка из прописных русских букв </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если текст пустой, содержит недопустимые символы или короче ключа </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modeBetaCipher_8cpp_source.html">modeBetaCipher.cpp</a> строка <a class="el" href="modeBetaCipher_8cpp_source.html#l00101">101</a></p>
+
+</div>
+</div>
+<a id="a49874c9c9d208587fbcd50bf405444ac" name="a49874c9c9d208587fbcd50bf405444ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49874c9c9d208587fbcd50bf405444ac">&#9670;&#160;</a></span>encrypt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modeBetaCipher::encrypt </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Зашифрование открытого текста </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>Открытый текст. Строчные символы автоматически преобразуются к прописным. Все не-буквы удаляются. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Зашифрованная строка из прописных русских букв </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если текст пустой, не содержит русских букв или короче ключа </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modeBetaCipher_8cpp_source.html">modeBetaCipher.cpp</a> строка <a class="el" href="modeBetaCipher_8cpp_source.html#l00078">78</a></p>
+
+</div>
+</div>
+<a id="a397a667df3d80617b1eb2a50e555fc28" name="a397a667df3d80617b1eb2a50e555fc28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a397a667df3d80617b1eb2a50e555fc28">&#9670;&#160;</a></span>getValidCipherText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modeBetaCipher::getValidCipherText </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Валидация зашифрованного текста </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>Исходный зашифрованный текст </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Тот же текст без изменений </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если текст пустой </td></tr>
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если есть символы, отличные от прописных русских букв </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modeBetaCipher_8cpp_source.html">modeBetaCipher.cpp</a> строка <a class="el" href="modeBetaCipher_8cpp_source.html#l00059">59</a></p>
+
+</div>
+</div>
+<a id="afed8bcc8d803126d9786e83f2853d60d" name="afed8bcc8d803126d9786e83f2853d60d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afed8bcc8d803126d9786e83f2853d60d">&#9670;&#160;</a></span>getValidOpenText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modeBetaCipher::getValidOpenText </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Валидация и нормализация открытого текста </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>Исходный открытый текст </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Текст из прописных русских букв без не-букв </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение для ошибок модуля шифрования Гронсфельда">cipher_error</a></td><td>если после удаления не-букв текст пустой </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="modeBetaCipher_8cpp_source.html">modeBetaCipher.cpp</a> строка <a class="el" href="modeBetaCipher_8cpp_source.html#l00047">47</a></p>
+
+</div>
+</div>
+<h2 class="groupheader">Данные класса</h2>
+<a id="a15bc3f884cf6fdb14732f8f4ff0009a4" name="a15bc3f884cf6fdb14732f8f4ff0009a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15bc3f884cf6fdb14732f8f4ff0009a4">&#9670;&#160;</a></span>cols</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned modeBetaCipher::cols</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Количество столбцов таблицы (ключ) </p>
+
+<p class="definition">См. определение в файле <a class="el" href="modeBetaCipher_8h_source.html">modeBetaCipher.h</a> строка <a class="el" href="modeBetaCipher_8h_source.html#l00050">50</a></p>
+
+</div>
+</div>
+<a id="ad36c657d0dab56afef91cc8acf6dccd0" name="ad36c657d0dab56afef91cc8acf6dccd0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad36c657d0dab56afef91cc8acf6dccd0">&#9670;&#160;</a></span>MAX_KEY</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr unsigned modeBetaCipher::MAX_KEY = 100</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Максимально допустимый ключ </p>
+
+<p class="definition">См. определение в файле <a class="el" href="modeBetaCipher_8h_source.html">modeBetaCipher.h</a> строка <a class="el" href="modeBetaCipher_8h_source.html#l00052">52</a></p>
+
+</div>
+</div>
+<a id="a412889841779526010ecb55486da638a" name="a412889841779526010ecb55486da638a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a412889841779526010ecb55486da638a">&#9670;&#160;</a></span>MIN_KEY</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr unsigned modeBetaCipher::MIN_KEY = 2</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Минимально допустимый ключ </p>
+
+<p class="definition">См. определение в файле <a class="el" href="modeBetaCipher_8h_source.html">modeBetaCipher.h</a> строка <a class="el" href="modeBetaCipher_8h_source.html#l00051">51</a></p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>B/<a class="el" href="modeBetaCipher_8h_source.html">modeBetaCipher.h</a></li>
+<li>B/<a class="el" href="modeBetaCipher_8cpp_source.html">modeBetaCipher.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

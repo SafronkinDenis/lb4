@@ -1,0 +1,144 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Шифры Гронсфельда и маршрутной перестановки: Исходный файл B/modeBetaCipher.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Шифры Гронсфельда и маршрутной перестановки<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_5325fb350d199888f39d2656ec7de4d2.html">B</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">modeBetaCipher.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="modeBetaCipher_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">class </span><a class="code hl_class" href="classcipher__error.html">cipher_error</a> : <span class="keyword">public</span> std::invalid_argument {</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">public</span>:</div>
+<div class="foldopen" id="foldopen00028" data-start="{" data-end="}">
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="classcipher__error.html#aac662e216a84bfeb873303c7b88d029e">   28</a></span>    <span class="keyword">explicit</span> <a class="code hl_function" href="classcipher__error.html#aac662e216a84bfeb873303c7b88d029e">cipher_error</a>(<span class="keyword">const</span> std::string&amp; what_arg)</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        : std::invalid_argument(what_arg) {}</div>
+</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="foldopen" id="foldopen00035" data-start="{" data-end="}">
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="classcipher__error.html#a18cf27d9c2cd2538d3cb8f17e9a55f3e">   35</a></span>    <span class="keyword">explicit</span> <a class="code hl_function" href="classcipher__error.html#a18cf27d9c2cd2538d3cb8f17e9a55f3e">cipher_error</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* what_arg)</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        : std::invalid_argument(what_arg) {}</div>
+</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>};</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="foldopen" id="foldopen00048" data-start="{" data-end="};">
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classmodeBetaCipher.html">   48</a></span><span class="keyword">class </span><a class="code hl_class" href="classmodeBetaCipher.html">modeBetaCipher</a> {</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">   50</a></span>    <span class="keywordtype">unsigned</span> <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>;                                  </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="classmodeBetaCipher.html#a412889841779526010ecb55486da638a">   51</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">unsigned</span> <a class="code hl_variable" href="classmodeBetaCipher.html#a412889841779526010ecb55486da638a">MIN_KEY</a> = 2;          </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="classmodeBetaCipher.html#ad36c657d0dab56afef91cc8acf6dccd0">   52</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">unsigned</span> <a class="code hl_variable" href="classmodeBetaCipher.html#ad36c657d0dab56afef91cc8acf6dccd0">MAX_KEY</a> = 100;        </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    std::wstring <a class="code hl_function" href="classmodeBetaCipher.html#afed8bcc8d803126d9786e83f2853d60d">getValidOpenText</a>(<span class="keyword">const</span> std::wstring&amp; s);</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    std::wstring <a class="code hl_function" href="classmodeBetaCipher.html#a397a667df3d80617b1eb2a50e555fc28">getValidCipherText</a>(<span class="keyword">const</span> std::wstring&amp; s);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classmodeBetaCipher.html#a875ec7555cc43af953d70a2bf46b8d3d">checkUsefulPermutation</a>(<span class="keywordtype">unsigned</span> n) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="classmodeBetaCipher.html#a9ddaf1a7b42e69210d148f79bb91ddd0">   80</a></span>    <a class="code hl_function" href="classmodeBetaCipher.html#a9ddaf1a7b42e69210d148f79bb91ddd0">modeBetaCipher</a>() = <span class="keyword">delete</span>; </div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="classmodeBetaCipher.html#a9ddaf1a7b42e69210d148f79bb91ddd0">modeBetaCipher</a>(<span class="keywordtype">unsigned</span> key);</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    std::wstring <a class="code hl_function" href="classmodeBetaCipher.html#a49874c9c9d208587fbcd50bf405444ac">encrypt</a>(<span class="keyword">const</span> std::wstring&amp; text);</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    std::wstring <a class="code hl_function" href="classmodeBetaCipher.html#a9eb2458a00d80abcf96900d4ca10f19b">decrypt</a>(<span class="keyword">const</span> std::wstring&amp; text);</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>};</div>
+</div>
+<div class="ttc" id="aclasscipher__error_html"><div class="ttname"><a href="classcipher__error.html">cipher_error</a></div><div class="ttdoc">Класс-исключение для ошибок модуля шифрования Гронсфельда</div><div class="ttdef"><b>Definition</b> <a href="modAlphaCipher_8h_source.html#l00023">modAlphaCipher.h:23</a></div></div>
+<div class="ttc" id="aclasscipher__error_html_a18cf27d9c2cd2538d3cb8f17e9a55f3e"><div class="ttname"><a href="classcipher__error.html#a18cf27d9c2cd2538d3cb8f17e9a55f3e">cipher_error::cipher_error</a></div><div class="ttdeci">cipher_error(const char *what_arg)</div><div class="ttdoc">Конструктор исключения из C-строки</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8h_source.html#l00035">modeBetaCipher.h:35</a></div></div>
+<div class="ttc" id="aclasscipher__error_html_aac662e216a84bfeb873303c7b88d029e"><div class="ttname"><a href="classcipher__error.html#aac662e216a84bfeb873303c7b88d029e">cipher_error::cipher_error</a></div><div class="ttdeci">cipher_error(const std::string &amp;what_arg)</div><div class="ttdoc">Конструктор исключения из строки</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8h_source.html#l00028">modeBetaCipher.h:28</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html"><div class="ttname"><a href="classmodeBetaCipher.html">modeBetaCipher</a></div><div class="ttdoc">Шифр табличной маршрутной перестановки</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8h_source.html#l00048">modeBetaCipher.h:48</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a15bc3f884cf6fdb14732f8f4ff0009a4"><div class="ttname"><a href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">modeBetaCipher::cols</a></div><div class="ttdeci">unsigned cols</div><div class="ttdoc">Количество столбцов таблицы (ключ)</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8h_source.html#l00050">modeBetaCipher.h:50</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a397a667df3d80617b1eb2a50e555fc28"><div class="ttname"><a href="classmodeBetaCipher.html#a397a667df3d80617b1eb2a50e555fc28">modeBetaCipher::getValidCipherText</a></div><div class="ttdeci">std::wstring getValidCipherText(const std::wstring &amp;s)</div><div class="ttdoc">Валидация зашифрованного текста</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8cpp_source.html#l00059">modeBetaCipher.cpp:59</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a412889841779526010ecb55486da638a"><div class="ttname"><a href="classmodeBetaCipher.html#a412889841779526010ecb55486da638a">modeBetaCipher::MIN_KEY</a></div><div class="ttdeci">static constexpr unsigned MIN_KEY</div><div class="ttdoc">Минимально допустимый ключ</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8h_source.html#l00051">modeBetaCipher.h:51</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a49874c9c9d208587fbcd50bf405444ac"><div class="ttname"><a href="classmodeBetaCipher.html#a49874c9c9d208587fbcd50bf405444ac">modeBetaCipher::encrypt</a></div><div class="ttdeci">std::wstring encrypt(const std::wstring &amp;text)</div><div class="ttdoc">Зашифрование открытого текста</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8cpp_source.html#l00078">modeBetaCipher.cpp:78</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a875ec7555cc43af953d70a2bf46b8d3d"><div class="ttname"><a href="classmodeBetaCipher.html#a875ec7555cc43af953d70a2bf46b8d3d">modeBetaCipher::checkUsefulPermutation</a></div><div class="ttdeci">void checkUsefulPermutation(unsigned n) const</div><div class="ttdoc">Проверка невырожденности перестановки</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8cpp_source.html#l00071">modeBetaCipher.cpp:71</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a9ddaf1a7b42e69210d148f79bb91ddd0"><div class="ttname"><a href="classmodeBetaCipher.html#a9ddaf1a7b42e69210d148f79bb91ddd0">modeBetaCipher::modeBetaCipher</a></div><div class="ttdeci">modeBetaCipher()=delete</div><div class="ttdoc">Запрет конструктора без ключа</div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a9eb2458a00d80abcf96900d4ca10f19b"><div class="ttname"><a href="classmodeBetaCipher.html#a9eb2458a00d80abcf96900d4ca10f19b">modeBetaCipher::decrypt</a></div><div class="ttdeci">std::wstring decrypt(const std::wstring &amp;text)</div><div class="ttdoc">Расшифрование зашифрованного текста</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8cpp_source.html#l00101">modeBetaCipher.cpp:101</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_ad36c657d0dab56afef91cc8acf6dccd0"><div class="ttname"><a href="classmodeBetaCipher.html#ad36c657d0dab56afef91cc8acf6dccd0">modeBetaCipher::MAX_KEY</a></div><div class="ttdeci">static constexpr unsigned MAX_KEY</div><div class="ttdoc">Максимально допустимый ключ</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8h_source.html#l00052">modeBetaCipher.h:52</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_afed8bcc8d803126d9786e83f2853d60d"><div class="ttname"><a href="classmodeBetaCipher.html#afed8bcc8d803126d9786e83f2853d60d">modeBetaCipher::getValidOpenText</a></div><div class="ttdeci">std::wstring getValidOpenText(const std::wstring &amp;s)</div><div class="ttdoc">Валидация и нормализация открытого текста</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8cpp_source.html#l00047">modeBetaCipher.cpp:47</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

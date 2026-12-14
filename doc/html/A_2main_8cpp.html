@@ -1,0 +1,200 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Шифры Гронсфельда и маршрутной перестановки: Файл A/main.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Шифры Гронсфельда и маршрутной перестановки<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_0161d4658f44f803d8ebcc009cce89ba.html">A</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Функции</a>  </div>
+  <div class="headertitle"><div class="title">Файл main.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Главный модуль программы шифрования Гронсфельда  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &lt;iostream&gt;</code><br />
+<code>#include &lt;locale&gt;</code><br />
+<code>#include &lt;limits&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+<code>#include &quot;<a class="el" href="modAlphaCipher_8h_source.html">modAlphaCipher.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Граф включаемых заголовочных файлов для main.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="A_2main_8cpp__incl.png" border="0" usemap="#aA_2main_8cpp" alt=""/></div>
+<map name="aA_2main_8cpp" id="aA_2main_8cpp">
+<area shape="rect" title="Главный модуль программы шифрования Гронсфельда" alt="" coords="210,5,305,31"/>
+<area shape="rect" title=" " alt="" coords="5,79,85,104"/>
+<area shape="poly" title=" " alt="" coords="224,33,93,77,92,72,222,28"/>
+<area shape="rect" title=" " alt="" coords="109,79,171,104"/>
+<area shape="poly" title=" " alt="" coords="240,33,172,74,170,69,237,28"/>
+<area shape="rect" title=" " alt="" coords="195,79,253,104"/>
+<area shape="poly" title=" " alt="" coords="254,32,238,67,233,65,249,30"/>
+<area shape="rect" title=" " alt="" coords="243,152,301,177"/>
+<area shape="poly" title=" " alt="" coords="262,30,268,78,273,138,268,138,263,79,256,31"/>
+<area shape="rect" title=" " alt="" coords="326,152,413,177"/>
+<area shape="poly" title=" " alt="" coords="269,29,354,140,350,143,264,33"/>
+<area shape="rect" href="modAlphaCipher_8h.html" title="Заголовочный файл модуля шифрования Гронсфельда" alt="" coords="379,79,520,104"/>
+<area shape="poly" title=" " alt="" coords="289,28,406,71,404,76,287,33"/>
+<area shape="poly" title=" " alt="" coords="422,106,314,149,312,144,420,102"/>
+<area shape="poly" title=" " alt="" coords="438,106,394,145,391,141,435,102"/>
+<area shape="rect" title=" " alt="" coords="437,152,499,177"/>
+<area shape="poly" title=" " alt="" coords="455,104,464,138,459,140,450,105"/>
+<area shape="rect" title=" " alt="" coords="524,152,575,177"/>
+<area shape="poly" title=" " alt="" coords="467,102,523,142,520,146,464,106"/>
+</map>
+</div>
+</div>
+<p><a href="A_2main_8cpp_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:a2c4cf0e3687e440e87d739cc15e69693" id="r_a2c4cf0e3687e440e87d739cc15e69693"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="A_2main_8cpp.html#a2c4cf0e3687e440e87d739cc15e69693">setLocale</a> (const char *name)</td></tr>
+<tr class="memdesc:a2c4cf0e3687e440e87d739cc15e69693"><td class="mdescLeft">&#160;</td><td class="mdescRight">Установка UTF-8 локали  <br /></td></tr>
+<tr class="separator:a2c4cf0e3687e440e87d739cc15e69693"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4" id="r_ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="A_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
+<tr class="memdesc:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Точка входа в программу  <br /></td></tr>
+<tr class="separator:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Главный модуль программы шифрования Гронсфельда </p>
+<p>Реализует пользовательский интерфейс для зашифрования и расшифрования текста методом Гронсфельда. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="A_2main_8cpp_source.html">main.cpp</a></p>
+</div><h2 class="groupheader">Функции</h2>
+<a id="ae66f6b31b5ad750f1fe042a706a4e3d4" name="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Точка входа в программу </p>
+<dl class="section return"><dt>Возвращает</dt><dd>0 при успешном завершении, 1 при ошибке</dd></dl>
+<p>Программа запрашивает ключ, затем в цикле позволяет выполнять зашифрование и расшифрование текста. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="A_2main_8cpp_source.html">main.cpp</a> строка <a class="el" href="A_2main_8cpp_source.html#l00040">40</a></p>
+
+</div>
+</div>
+<a id="a2c4cf0e3687e440e87d739cc15e69693" name="a2c4cf0e3687e440e87d739cc15e69693"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c4cf0e3687e440e87d739cc15e69693">&#9670;&#160;</a></span>setLocale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool setLocale </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>name</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Установка UTF-8 локали </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">name</td><td>Имя локали (например, "ru_RU.UTF-8") </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если локаль установлена успешно, иначе false </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="A_2main_8cpp_source.html">main.cpp</a> строка <a class="el" href="A_2main_8cpp_source.html#l00022">22</a></p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

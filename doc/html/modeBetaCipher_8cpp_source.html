@@ -1,0 +1,224 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Шифры Гронсфельда и маршрутной перестановки: Исходный файл B/modeBetaCipher.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Шифры Гронсфельда и маршрутной перестановки<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_5325fb350d199888f39d2656ec7de4d2.html">B</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">modeBetaCipher.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="modeBetaCipher_8cpp.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="modeBetaCipher_8h.html">modeBetaCipher.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keywordtype">wchar_t</span> ruUpper(<span class="keywordtype">wchar_t</span> c) {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keywordflow">if</span> (c &gt;= L<span class="stringliteral">&#39;а&#39;</span> &amp;&amp; c &lt;= L<span class="stringliteral">&#39;я&#39;</span>) <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keywordtype">wchar_t</span><span class="keyword">&gt;</span>(c - L<span class="stringliteral">&#39;а&#39;</span> + L<span class="stringliteral">&#39;А&#39;</span>);</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordflow">if</span> (c == L<span class="stringliteral">&#39;ё&#39;</span>) <span class="keywordflow">return</span> L<span class="stringliteral">&#39;Ё&#39;</span>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordflow">return</span> c;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>}</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="keywordtype">bool</span> isRuUpper(<span class="keywordtype">wchar_t</span> c) {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keywordflow">return</span> (c &gt;= L<span class="stringliteral">&#39;А&#39;</span> &amp;&amp; c &lt;= L<span class="stringliteral">&#39;Я&#39;</span>) || c == L<span class="stringliteral">&#39;Ё&#39;</span>;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">const</span> <span class="keywordtype">wchar_t</span> EMPTY = L<span class="charliteral">&#39;_&#39;</span>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>}</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="foldopen" id="foldopen00037" data-start="{" data-end="}">
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classmodeBetaCipher.html#a2013ca61c8d3dfb289939fcb84ec526a">   37</a></span><a class="code hl_function" href="classmodeBetaCipher.html#a9ddaf1a7b42e69210d148f79bb91ddd0">modeBetaCipher::modeBetaCipher</a>(<span class="keywordtype">unsigned</span> key) {</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordflow">if</span> (key &lt; <a class="code hl_variable" href="classmodeBetaCipher.html#a412889841779526010ecb55486da638a">MIN_KEY</a>)</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        <span class="keywordflow">throw</span> <a class="code hl_class" href="classcipher__error.html">cipher_error</a>(<span class="stringliteral">&quot;Ключ (число столбцов) должен быть не меньше &quot;</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>                           + std::to_string(<a class="code hl_variable" href="classmodeBetaCipher.html#a412889841779526010ecb55486da638a">MIN_KEY</a>));</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordflow">if</span> (key &gt; <a class="code hl_variable" href="classmodeBetaCipher.html#ad36c657d0dab56afef91cc8acf6dccd0">MAX_KEY</a>)</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        <span class="keywordflow">throw</span> <a class="code hl_class" href="classcipher__error.html">cipher_error</a>(<span class="stringliteral">&quot;Слишком большой ключ: максимум &quot;</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>                           + std::to_string(<a class="code hl_variable" href="classmodeBetaCipher.html#ad36c657d0dab56afef91cc8acf6dccd0">MAX_KEY</a>) + <span class="stringliteral">&quot; столбцов&quot;</span>);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a> = key;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>}</div>
+</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classmodeBetaCipher.html#afed8bcc8d803126d9786e83f2853d60d">   47</a></span>std::wstring <a class="code hl_function" href="classmodeBetaCipher.html#afed8bcc8d803126d9786e83f2853d60d">modeBetaCipher::getValidOpenText</a>(<span class="keyword">const</span> std::wstring&amp; s) {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    std::wstring tmp;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordflow">for</span> (<span class="keywordtype">wchar_t</span> ch : s) {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <span class="keywordtype">wchar_t</span> c = ruUpper(ch);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordflow">if</span> (isRuUpper(c))</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>            tmp.push_back(c);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    }</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordflow">if</span> (tmp.empty())</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        <span class="keywordflow">throw</span> <a class="code hl_class" href="classcipher__error.html">cipher_error</a>(<span class="stringliteral">&quot;Пустой открытый текст: в сообщении нет русских букв&quot;</span>);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keywordflow">return</span> tmp;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>}</div>
+</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="foldopen" id="foldopen00059" data-start="{" data-end="}">
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="classmodeBetaCipher.html#a397a667df3d80617b1eb2a50e555fc28">   59</a></span>std::wstring <a class="code hl_function" href="classmodeBetaCipher.html#a397a667df3d80617b1eb2a50e555fc28">modeBetaCipher::getValidCipherText</a>(<span class="keyword">const</span> std::wstring&amp; s) {</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordflow">if</span> (s.empty())</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <span class="keywordflow">throw</span> <a class="code hl_class" href="classcipher__error.html">cipher_error</a>(<span class="stringliteral">&quot;Пустой шифротекст&quot;</span>);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i = 0; i &lt; s.size(); i++) {</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        <span class="keywordflow">if</span> (!isRuUpper(s[i]))</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>            <span class="keywordflow">throw</span> <a class="code hl_class" href="classcipher__error.html">cipher_error</a>(<span class="stringliteral">&quot;Недопустимый символ в шифротексте (позиция &quot;</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>                               + std::to_string(i + 1)</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>                               + <span class="stringliteral">&quot;): ожидаются только прописные русские буквы&quot;</span>);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    }</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <span class="keywordflow">return</span> s;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>}</div>
+</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="foldopen" id="foldopen00071" data-start="{" data-end="}">
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="classmodeBetaCipher.html#a875ec7555cc43af953d70a2bf46b8d3d">   71</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classmodeBetaCipher.html#a875ec7555cc43af953d70a2bf46b8d3d">modeBetaCipher::checkUsefulPermutation</a>(<span class="keywordtype">unsigned</span> n)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <span class="keywordflow">if</span> (n &lt; <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>)</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        <span class="keywordflow">throw</span> <a class="code hl_class" href="classcipher__error.html">cipher_error</a>(<span class="stringliteral">&quot;Текст короче ключа: длина текста &quot;</span> + std::to_string(n)</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>                           + <span class="stringliteral">&quot;, столбцов &quot;</span> + std::to_string(<a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>)</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>                           + <span class="stringliteral">&quot; — перестановка вырождается в переворот строки&quot;</span>);</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>}</div>
+</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
+<div class="foldopen" id="foldopen00078" data-start="{" data-end="}">
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="classmodeBetaCipher.html#a49874c9c9d208587fbcd50bf405444ac">   78</a></span>std::wstring <a class="code hl_function" href="classmodeBetaCipher.html#a49874c9c9d208587fbcd50bf405444ac">modeBetaCipher::encrypt</a>(<span class="keyword">const</span> std::wstring&amp; text) {</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <span class="keyword">const</span> std::wstring t = <a class="code hl_function" href="classmodeBetaCipher.html#afed8bcc8d803126d9786e83f2853d60d">getValidOpenText</a>(text);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> n = <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(t.size());</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <a class="code hl_function" href="classmodeBetaCipher.html#a875ec7555cc43af953d70a2bf46b8d3d">checkUsefulPermutation</a>(n);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> rows = (n + <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a> - 1) / <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <span class="comment">// Запись по горизонтали: слева направо, сверху вниз</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    std::vector&lt;std::vector&lt;wchar_t&gt;&gt; table(rows, std::vector&lt;wchar_t&gt;(<a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>, EMPTY));</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    <span class="keywordtype">unsigned</span> k = 0;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> r = 0; r &lt; rows; r++)</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> c = 0; c &lt; <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>; c++)</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>            <span class="keywordflow">if</span> (k &lt; n) table[r][c] = t[k++];</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    <span class="comment">// Считывание: сверху вниз, справа налево</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    std::wstring result;</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    result.reserve(n);</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> c = <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>; c-- &gt; 0; )</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> r = 0; r &lt; rows; r++)</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>            <span class="keywordflow">if</span> (table[r][c] != EMPTY) result.push_back(table[r][c]);</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>}</div>
+</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
+<div class="foldopen" id="foldopen00101" data-start="{" data-end="}">
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="classmodeBetaCipher.html#a9eb2458a00d80abcf96900d4ca10f19b">  101</a></span>std::wstring <a class="code hl_function" href="classmodeBetaCipher.html#a9eb2458a00d80abcf96900d4ca10f19b">modeBetaCipher::decrypt</a>(<span class="keyword">const</span> std::wstring&amp; text) {</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    <span class="keyword">const</span> std::wstring t = <a class="code hl_function" href="classmodeBetaCipher.html#a397a667df3d80617b1eb2a50e555fc28">getValidCipherText</a>(text);</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> n = <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(t.size());</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <a class="code hl_function" href="classmodeBetaCipher.html#a875ec7555cc43af953d70a2bf46b8d3d">checkUsefulPermutation</a>(n);</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span> </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> rows = (n + <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a> - 1) / <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>;</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    <span class="comment">// Незаполненные клетки могут быть только в последней строке справа,</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    <span class="comment">// поэтому правые столбцы короче на одну клетку</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> shortCols = rows * <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a> - n;</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    std::vector&lt;unsigned&gt; height(<a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>, rows);</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i = 0; i &lt; shortCols; i++)</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>        height[<a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a> - 1 - i] = rows - 1;</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span> </div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <span class="comment">// Восстановление таблицы: заполняем столбцы справа налево, сверху вниз</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    std::vector&lt;std::vector&lt;wchar_t&gt;&gt; table(rows, std::vector&lt;wchar_t&gt;(<a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>, EMPTY));</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordtype">unsigned</span> k = 0;</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> c = <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>; c-- &gt; 0; )</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> r = 0; r &lt; height[c]; r++)</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>            table[r][c] = t[k++];</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span> </div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    <span class="comment">// Чтение по горизонтали: слева направо, сверху вниз</span></div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    std::wstring result;</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    result.reserve(n);</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> r = 0; r &lt; rows; r++)</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> c = 0; c &lt; <a class="code hl_variable" href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">cols</a>; c++)</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>            <span class="keywordflow">if</span> (table[r][c] != EMPTY) result.push_back(table[r][c]);</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>}</div>
+</div>
+<div class="ttc" id="aclasscipher__error_html"><div class="ttname"><a href="classcipher__error.html">cipher_error</a></div><div class="ttdoc">Класс-исключение для ошибок модуля шифрования Гронсфельда</div><div class="ttdef"><b>Definition</b> <a href="modAlphaCipher_8h_source.html#l00023">modAlphaCipher.h:23</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a15bc3f884cf6fdb14732f8f4ff0009a4"><div class="ttname"><a href="classmodeBetaCipher.html#a15bc3f884cf6fdb14732f8f4ff0009a4">modeBetaCipher::cols</a></div><div class="ttdeci">unsigned cols</div><div class="ttdoc">Количество столбцов таблицы (ключ)</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8h_source.html#l00050">modeBetaCipher.h:50</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a397a667df3d80617b1eb2a50e555fc28"><div class="ttname"><a href="classmodeBetaCipher.html#a397a667df3d80617b1eb2a50e555fc28">modeBetaCipher::getValidCipherText</a></div><div class="ttdeci">std::wstring getValidCipherText(const std::wstring &amp;s)</div><div class="ttdoc">Валидация зашифрованного текста</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8cpp_source.html#l00059">modeBetaCipher.cpp:59</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a412889841779526010ecb55486da638a"><div class="ttname"><a href="classmodeBetaCipher.html#a412889841779526010ecb55486da638a">modeBetaCipher::MIN_KEY</a></div><div class="ttdeci">static constexpr unsigned MIN_KEY</div><div class="ttdoc">Минимально допустимый ключ</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8h_source.html#l00051">modeBetaCipher.h:51</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a49874c9c9d208587fbcd50bf405444ac"><div class="ttname"><a href="classmodeBetaCipher.html#a49874c9c9d208587fbcd50bf405444ac">modeBetaCipher::encrypt</a></div><div class="ttdeci">std::wstring encrypt(const std::wstring &amp;text)</div><div class="ttdoc">Зашифрование открытого текста</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8cpp_source.html#l00078">modeBetaCipher.cpp:78</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a875ec7555cc43af953d70a2bf46b8d3d"><div class="ttname"><a href="classmodeBetaCipher.html#a875ec7555cc43af953d70a2bf46b8d3d">modeBetaCipher::checkUsefulPermutation</a></div><div class="ttdeci">void checkUsefulPermutation(unsigned n) const</div><div class="ttdoc">Проверка невырожденности перестановки</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8cpp_source.html#l00071">modeBetaCipher.cpp:71</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a9ddaf1a7b42e69210d148f79bb91ddd0"><div class="ttname"><a href="classmodeBetaCipher.html#a9ddaf1a7b42e69210d148f79bb91ddd0">modeBetaCipher::modeBetaCipher</a></div><div class="ttdeci">modeBetaCipher()=delete</div><div class="ttdoc">Запрет конструктора без ключа</div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_a9eb2458a00d80abcf96900d4ca10f19b"><div class="ttname"><a href="classmodeBetaCipher.html#a9eb2458a00d80abcf96900d4ca10f19b">modeBetaCipher::decrypt</a></div><div class="ttdeci">std::wstring decrypt(const std::wstring &amp;text)</div><div class="ttdoc">Расшифрование зашифрованного текста</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8cpp_source.html#l00101">modeBetaCipher.cpp:101</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_ad36c657d0dab56afef91cc8acf6dccd0"><div class="ttname"><a href="classmodeBetaCipher.html#ad36c657d0dab56afef91cc8acf6dccd0">modeBetaCipher::MAX_KEY</a></div><div class="ttdeci">static constexpr unsigned MAX_KEY</div><div class="ttdoc">Максимально допустимый ключ</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8h_source.html#l00052">modeBetaCipher.h:52</a></div></div>
+<div class="ttc" id="aclassmodeBetaCipher_html_afed8bcc8d803126d9786e83f2853d60d"><div class="ttname"><a href="classmodeBetaCipher.html#afed8bcc8d803126d9786e83f2853d60d">modeBetaCipher::getValidOpenText</a></div><div class="ttdeci">std::wstring getValidOpenText(const std::wstring &amp;s)</div><div class="ttdoc">Валидация и нормализация открытого текста</div><div class="ttdef"><b>Definition</b> <a href="modeBetaCipher_8cpp_source.html#l00047">modeBetaCipher.cpp:47</a></div></div>
+<div class="ttc" id="amodeBetaCipher_8h_html"><div class="ttname"><a href="modeBetaCipher_8h.html">modeBetaCipher.h</a></div><div class="ttdoc">Заголовочный файл модуля шифрования табличной маршрутной перестановки</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>
